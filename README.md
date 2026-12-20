@@ -16,6 +16,37 @@ The full shopping journey, end to end:
 
 The bag, coupon, wishlist and last-used payment preference persist in `localStorage` (`nimbu.store.v1`), so a refresh keeps the bag intact.
 
+## 🚀 Live deployment
+
+**Live URL:** https://nimbu-storefront.vercel.app
+
+### Live screenshots (from the deployed URL)
+
+Every screenshot below was captured from the **live Vercel deployment** (not localhost) by actually completing the flow end to end:
+
+- Added **Dhoop Chhaon Candle** (Wild Fig, `₹649`) + **Chai Chaupal Cup Set** (Set of 2, `₹1,099`) → bag total **`₹1,748`**, total MRP `₹2,398`, product discount `₹650`, delivery **FREE**
+- Applied the highlighted best coupon **`BIGSIP`** (15% off, `₹262` saved) → payable **`₹1,486`**
+- Paid with **UPI · Google Pay** on the mock payment screen → order placed → success screen
+- Live test orders created during capture: `NIMBU-RT6XHU` (desktop) and `NIMBU-AS8GKX` (mobile)
+
+#### Desktop — 1440 × 900
+
+| # | Screen | Live screenshot |
+|---|---|---|
+| 1 | **Product listing** — 16 products, category filters, search, sort, wishlist, quick variant picker | <img src="docs/screenshots/live/desktop/01-listing.png" width="760" alt="Live product listing on desktop"> |
+| 2 | **Bag** — Dhoop Chhaon Candle + Chai Chaupal Cup Set, price breakdown, free-delivery meter, coupon CTA | <img src="docs/screenshots/live/desktop/02-bag.png" width="760" alt="Live bag page on desktop"> |
+| 3 | **Coupons** — available/unavailable split, best-offer badge `BIGSIP`, manual code entry, bag summary | <img src="docs/screenshots/live/desktop/03-coupons.png" width="760" alt="Live coupons page on desktop"> |
+| 4 | **Checkout & payment** — saved address, delivery slot, UPI (Google Pay selected), order summary with payable `₹1,486` | <img src="docs/screenshots/live/desktop/04-checkout.png" width="760" alt="Live checkout page on desktop"> |
+| 5 | **Payment success** — order ID, amount paid, payment method, date/time, items summary, receipt/share actions | <img src="docs/screenshots/live/desktop/05-success.png" width="760" alt="Live payment success page on desktop"> |
+
+#### Mobile — 390 × 844
+
+| Listing | Bag | Coupons | Checkout (sticky pay bar) | Success |
+|---|---|---|---|---|
+| <img src="docs/screenshots/live/mobile/01-listing.png" width="165" alt="Live product listing on mobile"> | <img src="docs/screenshots/live/mobile/02-bag.png" width="165" alt="Live bag page on mobile"> | <img src="docs/screenshots/live/mobile/03-coupons.png" width="165" alt="Live coupons page on mobile"> | <img src="docs/screenshots/live/mobile/04-checkout.png" width="165" alt="Live checkout page on mobile"> | <img src="docs/screenshots/live/mobile/05-success.png" width="165" alt="Live payment success page on mobile"> |
+
+> The earlier local-run screenshots (same five screens, before deployment) are still available in [`docs/screenshots/desktop`](docs/screenshots/desktop) and [`docs/screenshots/mobile`](docs/screenshots/mobile).
+
 ## Tech
 
 - [Vite](https://vite.dev/) + [React](https://react.dev/) + [TypeScript](https://www.typescriptlang.org/)
