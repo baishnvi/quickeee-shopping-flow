@@ -1,0 +1,38 @@
+@import './tokens.css';
+@import './base.css';
+@import './layout.css';
+@import './home.css';
+@import './bag.css';
+@import './coupons.css';
+@import './checkout.css';
+@import './success.css';
+@import './overlays.css';
+
+/* ==========================================================================
+   Motion preferences — keep everything usable, just calmer.
+   ========================================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .success-check__circle,
+  .success-check__tick {
+    stroke-dashoffset: 0 !important;
+  }
+
+  .ticker__track,
+  .marquee-band__track {
+    animation: none !important;
+  }
+}

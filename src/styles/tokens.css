@@ -1,0 +1,76 @@
+/* ==========================================================================
+   Nimbu design tokens — warm paper, ink borders, citrus hits.
+   ========================================================================== */
+
+:root {
+  /* Surfaces */
+  --paper: #f4eedf;
+  --paper-2: #ece3cf;
+  --card: #fffdf5;
+  --card-2: #faf5e8;
+
+  /* Ink */
+  --ink: #171712;
+  --ink-2: #34332b;
+  --ink-3: #5c5848;
+  --muted: #6f6a59;
+  --line: rgba(23, 23, 18, 0.16);
+  --line-soft: rgba(23, 23, 18, 0.09);
+  --line-ink: #171712;
+
+  /* Citrus + ticket palette */
+  --lime: #d7f25b;
+  --lime-soft: #e9f8a8;
+  --lime-deep: #b9d93a;
+  --tang: #ff5b22;
+  --tang-deep: #ac370f;
+  --tang-soft: #ffe0d2;
+  --butter: #ffe38a;
+  --rose: #f7b6c8;
+  --mint: #bfead2;
+  --sky: #b8ddf7;
+  --stone: #e6dfcf;
+  --blue: #2f4bff;
+
+  /* Status */
+  --green: #1c7a4c;
+  --green-soft: #dff3e6;
+  --red: #c2351b;
+  --red-soft: #fde5dd;
+  --amber: #8a5a00;
+  --amber-soft: #ffeec2;
+
+  /* Typography */
+  --font-display: 'Bricolage Grotesque Variable', 'Bricolage Grotesque', 'Trebuchet MS', sans-serif;
+  --font-body: 'DM Sans Variable', 'DM Sans', 'Segoe UI', sans-serif;
+  --font-mono: 'Space Mono', 'Courier New', monospace;
+
+  /* Radii */
+  --r-xs: 8px;
+  --r-sm: 12px;
+  --r-md: 18px;
+  --r-lg: 24px;
+  --r-xl: 32px;
+  --r-pill: 999px;
+
+  /* Shadows — hard offset “printed sticker” look */
+  --shadow-sm: 2px 2px 0 var(--ink);
+  --shadow-md: 4px 4px 0 var(--ink);
+  --shadow-lg: 7px 7px 0 var(--ink);
+  --shadow-soft: 0 18px 40px -22px rgba(23, 23, 18, 0.45);
+
+  /* Layout */
+  --container: 1280px;
+  --gutter: clamp(16px, 4vw, 40px);
+  --header-h: 70px;
+  --ticker-h: 34px;
+
+  /* Motion */
+  --ease-pop: cubic-bezier(0.22, 1.2, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 140ms;
+  --dur: 240ms;
+
+  /* Grain overlay */
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.09 0 0 0 0 0.09 0 0 0 0 0.07 0 0 0 0.14 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
+}
